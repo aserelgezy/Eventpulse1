@@ -1,5 +1,6 @@
-# EventPulse — Event Management Platform API
+Live demo: (Vercel link coming soon)
 
+# EventPulse — Event Management Platform API
 A Node.js / Express / MongoDB backend for managing events, categories, registrations, and real-time announcements.
 
 ## Tech Stack
